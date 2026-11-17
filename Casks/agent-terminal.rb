@@ -1,9 +1,9 @@
 cask "agent-terminal" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "71d5f9f2044b07265fddf645a52d1e75f753bb6bb50c6a65a2ccf039aaec7bc9",
-         intel: "73ae7279fb48afa167f63a43d8ca93b4f6e3554548ace640b7ef6aa0bbcdca40"
+  version "0.8.0"
+  sha256 arm:   "be0c6d68b8bde3d5e7f378dfbf60e7e3fd0aa5704864eb624ef097550fae294f",
+         intel: "fd081baf6fffeb27c98ce57faa0e89bca8abb10cd640efb736a0b28a8740a989"
 
   url "https://github.com/DaniAkash/agent-terminal/releases/download/v#{version}/agent-terminal-#{arch}.dmg"
   name "Agent Terminal"
